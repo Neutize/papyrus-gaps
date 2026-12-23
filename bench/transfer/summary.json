@@ -1,0 +1,256 @@
+{
+  "mode": "transfer",
+  "archive": "28aaad88aa31c37c9bf5412cd9c451db6035af34103ca7435fb7662bb9cf1fd1",
+  "implementation": {
+    "__init__.py": "2f5c7742679c90510f5a96c68bd9da1d244c08747cff42b63b517692b9d6403d",
+    "__main__.py": "8215ac813c7de5e9da5046ac3520885f8d2b470c586b4c494eab65e9376aeed0",
+    "consensus.py": "5692ff253c5bc6f791e20c453781624b3dceeeeab81aaf00bbfc2a646aa1e81f",
+    "ct.py": "078dfca1d24dd2f01d0f5690dbdc9bdbb9c180941cc3b7024e99f85bbd0e51da",
+    "data.py": "3edda2d9c02bc151b2b48d02e99faa153dbe1cecc1372b10c1d252d375ba7b6a",
+    "evaluate.py": "9ac5ecc90434c9c34ed62b223f292b10bccf755a72abb6d5bb02779078b3c65f",
+    "features.py": "5c0e47297701b10b2930d2f4468acea843c3335130850d77cf81faa258f77ea5",
+    "gaps.py": "60d709baf51010034a0043bbc4f4c0bf1831326d1f5d044619328c288a2be0e8",
+    "geometry.py": "be7cc247b585eb20b87cd6462121a9c4cc959393799babd6d0052d4d75f43475",
+    "match.py": "f34f605509cc915d42747d144a28e024ad744ead6246a80e5398cc53b69899ff",
+    "nml.py": "0de0545a69d13b74a039c002caf44cc7891361d5e5046899f7a64013b0331e24",
+    "review.py": "84647bd39811b015d67e7a401360d44bc5a9add25e5ca81e5246d58920a7ef59"
+  },
+  "fit_scroll": "s1a",
+  "cases": 45,
+  "pairs": 16065,
+  "positives": 1109,
+  "thresholds": [
+    3.5,
+    2.5
+  ],
+  "training_seconds": 1.5926430420950055,
+  "wall_seconds": 8.850581083912402,
+  "pairs_summary": [
+    {
+      "cut": 3.5,
+      "method": "nearest",
+      "crossings": 4824,
+      "eligible": 3748,
+      "retained": 3697,
+      "suggestions": 291,
+      "correct": 168,
+      "invalid_endpoint": 75,
+      "wrong_partner": 48,
+      "precision": 0.5773195876288659,
+      "recall": 0.044823906083244394,
+      "all_crossings": 0.03482587064676617
+    },
+    {
+      "cut": 3.5,
+      "method": "tangent",
+      "crossings": 4824,
+      "eligible": 3748,
+      "retained": 3697,
+      "suggestions": 291,
+      "correct": 250,
+      "invalid_endpoint": 10,
+      "wrong_partner": 31,
+      "precision": 0.8591065292096219,
+      "recall": 0.06670224119530416,
+      "all_crossings": 0.051824212271973466
+    },
+    {
+      "cut": 3.5,
+      "method": "smooth",
+      "crossings": 4824,
+      "eligible": 3748,
+      "retained": 3697,
+      "suggestions": 291,
+      "correct": 246,
+      "invalid_endpoint": 10,
+      "wrong_partner": 35,
+      "precision": 0.845360824742268,
+      "recall": 0.06563500533617929,
+      "all_crossings": 0.05099502487562189
+    },
+    {
+      "cut": 3.5,
+      "method": "transport",
+      "crossings": 4824,
+      "eligible": 3748,
+      "retained": 3697,
+      "suggestions": 291,
+      "correct": 268,
+      "invalid_endpoint": 3,
+      "wrong_partner": 20,
+      "precision": 0.9209621993127147,
+      "recall": 0.07150480256136606,
+      "all_crossings": 0.05555555555555555
+    },
+    {
+      "cut": 3.5,
+      "method": "learned_geometry",
+      "crossings": 4824,
+      "eligible": 3748,
+      "retained": 3697,
+      "suggestions": 291,
+      "correct": 290,
+      "invalid_endpoint": 1,
+      "wrong_partner": 0,
+      "precision": 0.9965635738831615,
+      "recall": 0.07737459978655283,
+      "all_crossings": 0.06011608623548922
+    },
+    {
+      "cut": 3.5,
+      "method": "ct",
+      "crossings": 4824,
+      "eligible": 3748,
+      "retained": 3697,
+      "suggestions": 291,
+      "correct": 290,
+      "invalid_endpoint": 0,
+      "wrong_partner": 1,
+      "precision": 0.9965635738831615,
+      "recall": 0.07737459978655283,
+      "all_crossings": 0.06011608623548922
+    },
+    {
+      "cut": 2.5,
+      "method": "nearest",
+      "crossings": 4824,
+      "eligible": 3748,
+      "retained": 3697,
+      "suggestions": 763,
+      "correct": 397,
+      "invalid_endpoint": 233,
+      "wrong_partner": 133,
+      "precision": 0.5203145478374837,
+      "recall": 0.105923159018143,
+      "all_crossings": 0.08229684908789386
+    },
+    {
+      "cut": 2.5,
+      "method": "tangent",
+      "crossings": 4824,
+      "eligible": 3748,
+      "retained": 3697,
+      "suggestions": 763,
+      "correct": 633,
+      "invalid_endpoint": 45,
+      "wrong_partner": 85,
+      "precision": 0.8296199213630406,
+      "recall": 0.16889007470651013,
+      "all_crossings": 0.13121890547263682
+    },
+    {
+      "cut": 2.5,
+      "method": "smooth",
+      "crossings": 4824,
+      "eligible": 3748,
+      "retained": 3697,
+      "suggestions": 763,
+      "correct": 626,
+      "invalid_endpoint": 49,
+      "wrong_partner": 88,
+      "precision": 0.8204456094364351,
+      "recall": 0.16702241195304163,
+      "all_crossings": 0.12976782752902155
+    },
+    {
+      "cut": 2.5,
+      "method": "transport",
+      "crossings": 4824,
+      "eligible": 3748,
+      "retained": 3697,
+      "suggestions": 763,
+      "correct": 673,
+      "invalid_endpoint": 35,
+      "wrong_partner": 55,
+      "precision": 0.8820445609436435,
+      "recall": 0.1795624332977588,
+      "all_crossings": 0.13951077943615256
+    },
+    {
+      "cut": 2.5,
+      "method": "learned_geometry",
+      "crossings": 4824,
+      "eligible": 3748,
+      "retained": 3697,
+      "suggestions": 763,
+      "correct": 744,
+      "invalid_endpoint": 10,
+      "wrong_partner": 9,
+      "precision": 0.9750982961992136,
+      "recall": 0.19850586979722518,
+      "all_crossings": 0.15422885572139303
+    },
+    {
+      "cut": 2.5,
+      "method": "ct",
+      "crossings": 4824,
+      "eligible": 3748,
+      "retained": 3697,
+      "suggestions": 763,
+      "correct": 754,
+      "invalid_endpoint": 8,
+      "wrong_partner": 1,
+      "precision": 0.9882044560943644,
+      "recall": 0.20117395944503735,
+      "all_crossings": 0.15630182421227198
+    }
+  ],
+  "paths_summary": [
+    {
+      "cut": 3.5,
+      "method": "straight",
+      "traces": 282,
+      "mean": 1.567410157591191,
+      "within_two": 0.7445266728337959
+    },
+    {
+      "cut": 3.5,
+      "method": "hermite",
+      "traces": 282,
+      "mean": 1.4824615516754476,
+      "within_two": 0.7664199814986123
+    },
+    {
+      "cut": 3.5,
+      "method": "refined",
+      "traces": 282,
+      "mean": 1.3290861829121738,
+      "within_two": 0.8313290163428924
+    },
+    {
+      "cut": 3.5,
+      "method": "rounded",
+      "traces": 282,
+      "mean": 1.3857272636321134,
+      "within_two": 0.8143694110391613
+    },
+    {
+      "cut": 2.5,
+      "method": "straight",
+      "traces": 743,
+      "mean": 2.003331585907775,
+      "within_two": 0.638714962841594
+    },
+    {
+      "cut": 2.5,
+      "method": "hermite",
+      "traces": 743,
+      "mean": 1.8796724428582363,
+      "within_two": 0.6661595178184797
+    },
+    {
+      "cut": 2.5,
+      "method": "refined",
+      "traces": 743,
+      "mean": 1.715926270821152,
+      "within_two": 0.72461817543449
+    },
+    {
+      "cut": 2.5,
+      "method": "rounded",
+      "traces": 743,
+      "mean": 1.7617255729271928,
+      "within_two": 0.7085844695418105
+    }
+  ]
+}

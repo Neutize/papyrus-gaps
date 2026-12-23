@@ -1,0 +1,32 @@
+{
+  "frozen_utc": "2026-12-23T08:04:13.727304+00:00",
+  "protocol_hash": "49d82ce142fed5b84f6e9ae54b212bfafff4a7703a394a96b119b452b312ba3e",
+  "archive_sha256": "28aaad88aa31c37c9bf5412cd9c451db6035af34103ca7435fb7662bb9cf1fd1",
+  "python": "3.12.13",
+  "fit": "s1a only",
+  "transfer": "s5",
+  "slabs_per_cube": 9,
+  "thresholds": [
+    3.5,
+    2.5
+  ],
+  "files": {
+    "bench/environment.txt": "4ead7b7f6a3a51776db897d5baa19b31fbcbb7887c21cb62431fec6904e16a40",
+    "bench/protocol.md": "49d82ce142fed5b84f6e9ae54b212bfafff4a7703a394a96b119b452b312ba3e",
+    "papyrus_gaps/__init__.py": "2f5c7742679c90510f5a96c68bd9da1d244c08747cff42b63b517692b9d6403d",
+    "papyrus_gaps/__main__.py": "8215ac813c7de5e9da5046ac3520885f8d2b470c586b4c494eab65e9376aeed0",
+    "papyrus_gaps/consensus.py": "5692ff253c5bc6f791e20c453781624b3dceeeeab81aaf00bbfc2a646aa1e81f",
+    "papyrus_gaps/ct.py": "078dfca1d24dd2f01d0f5690dbdc9bdbb9c180941cc3b7024e99f85bbd0e51da",
+    "papyrus_gaps/data.py": "3edda2d9c02bc151b2b48d02e99faa153dbe1cecc1372b10c1d252d375ba7b6a",
+    "papyrus_gaps/evaluate.py": "9ac5ecc90434c9c34ed62b223f292b10bccf755a72abb6d5bb02779078b3c65f",
+    "papyrus_gaps/features.py": "5c0e47297701b10b2930d2f4468acea843c3335130850d77cf81faa258f77ea5",
+    "papyrus_gaps/gaps.py": "60d709baf51010034a0043bbc4f4c0bf1831326d1f5d044619328c288a2be0e8",
+    "papyrus_gaps/geometry.py": "be7cc247b585eb20b87cd6462121a9c4cc959393799babd6d0052d4d75f43475",
+    "papyrus_gaps/match.py": "f34f605509cc915d42747d144a28e024ad744ead6246a80e5398cc53b69899ff",
+    "papyrus_gaps/nml.py": "0de0545a69d13b74a039c002caf44cc7891361d5e5046899f7a64013b0331e24",
+    "papyrus_gaps/review.py": "84647bd39811b015d67e7a401360d44bc5a9add25e5ca81e5246d58920a7ef59",
+    "pyproject.toml": "615911c5b590122d091748b2815f2216e76ffbc367c2549df417f26f09d3f787",
+    "tests/test_gaps.py": "8e295da3507d42d2c7dc1965f74a6e1e90c2fe404239f6d5ae7f4f1aaf66b867"
+  },
+  "development_cases": "a2ec65ed1a8c900b0e293729ba471fd797ad68e91dd934ccdb5d4daffa3eb33d"
+}
